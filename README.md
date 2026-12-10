@@ -1,4 +1,4 @@
-![Result](screenshotresult.png)
+![Result](screenshotsresult.png)
 
 # JD-CV Matcher
 
