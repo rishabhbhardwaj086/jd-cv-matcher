@@ -1,3 +1,5 @@
+![Result](screenshotresult.png)
+
 # JD-CV Matcher
 
 An LLM-powered tool that compares a CV with a job description. It returns a match score (0-100), matched and missing skills, and concrete suggestions to improve the CV.
